@@ -43,7 +43,7 @@ dotnet ef dbcontext scaffold "Server=localhost;Database=MaBase;User Id=monUtilis
 ### Étape 3 : Ajouter le DbContext dans le Startup
 Dans ton fichier Program.cs ou Startup.cs, en fonction de du projet,ajoute le DbContext pour l'utiliser dans l'application.
 
-## 3. Mettre à jour le modèle après des modifications dans la base de données
+## Mettre à jour le modèle après des modifications dans la base de données
 Si des modifications on était effectué dans la base de données (ajout de nouvelles tables, modification de colonnes, etc.), il faudra mettre à jour le modèle. Pour ce faire, il existe deux options :
 
 ### Option 1 : Regénérer le modèle avec **Scaffold-DbContext**
@@ -72,7 +72,7 @@ dotnet ef migrations add NomDeLaMigration
 dotnet ef database update
 ```
 Cela va mettre à jour la base de données en fonction des nouvelles entités modifiées dans le modèle.
-## 3. Résumé des étapes principales
+## Résumé des étapes principales
 * Database-First génère des entités à partir de la base de données existante.
 * Utilise Scaffold-DbContext pour générer les classes à partir de la base.
 * Pour mettre à jour, on peut soit régénérer les entités via Scaffold-DbContext, soit utiliser des migrations si on a modifié les entités.
