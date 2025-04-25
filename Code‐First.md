@@ -56,6 +56,7 @@ dotnet ef migrations add InitialCreate
 ```bash
 dotnet ef database update
 ```
+En revanche, dès que la base est partagée (entre plusieurs environnements ou développeurs) ou que le projet devient plus mature, il est préférable de générer les scripts SQL manuellement `dotnet ef migrations script -o migration.sql` . Ces scripts pourront ensuite être validés, versionnés, testés et appliqués proprement sur les environnements de test, préprod et prod.
 
 ## Résumé
 En résumé, l'approche Code-First permet de définir les modèles de données en code, puis de générer et gérer la base de données à partir de ces modèles. Cela simplifie le développement lorsqu'on n'a pas de base de données existante et que l'on souhaite partir de zéro.
