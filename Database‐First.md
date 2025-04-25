@@ -1,4 +1,4 @@
-# Qu'est-ce que Database-First ?
+## Qu'est-ce que Database-First ?
 
 Le modèle **Database-First** consiste à générer des classes de contexte (et des entités) à partir d'une base de données existante.
 On part de la base de données existante pour générer le modèle d'entités en C#.
