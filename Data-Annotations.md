@@ -15,3 +15,4 @@ public class Blog
 }
 ```
 Dans cet exemple, **[Required]** indique que la propriété Name est obligatoire, et **[MaxLength(200)]** limite la longueur de Name à 200 caractères.
+Data Annotations : Simple et rapide à utiliser, directement dans les classes de modèle.
