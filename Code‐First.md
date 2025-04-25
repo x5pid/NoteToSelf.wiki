@@ -56,7 +56,7 @@ dotnet ef migrations add InitialCreate
 ```bash
 dotnet ef database update
 ```
-Les migrations automatiques `dotnet ef database update` en développement local ou en phase de démarrage de projet : 
+Utiliser les migrations automatiques `dotnet ef database update` en développement local ou en phase de démarrage de projet : 
 ça permet d’aller vite et d’itérer rapidement sur ton modèle.
 
 En revanche, dès que la base est partagée (entre plusieurs environnements ou développeurs) ou que le projet devient plus mature, il est préférable de générer les scripts SQL manuellement `dotnet ef migrations script -o migration.sql` . Ces scripts pourront ensuite être validés, versionnés, testés et appliqués proprement sur les environnements de test, préprod et prod.
