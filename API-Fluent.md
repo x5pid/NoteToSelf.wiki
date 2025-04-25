@@ -12,4 +12,5 @@ protected override void OnModelCreating(ModelBuilder modelBuilder)
 }
 ```
 Ici, nous configurons la propriété Name de la même manière que les Data Annotations, mais en utilisant du code dans la méthode OnModelCreating.
-API Fluent : Plus flexible et puissant, surtout pour des configurations complexes ou des règles qui ne peuvent pas être exprimées avec des Data Annotations.
+
+**API Fluent** : Plus flexible et puissant, surtout pour des configurations complexes ou des règles qui ne peuvent pas être exprimées avec des Data Annotations.
